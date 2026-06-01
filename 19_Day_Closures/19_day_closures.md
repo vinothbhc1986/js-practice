@@ -68,14 +68,14 @@ function outerFunction() {
     }
 
     return {
-        plusOne:plusOne(),
-        minusOne:minusOne()
+        plusOne,
+        minusOne
     }
 }
 const innerFuncs = outerFunction()
 
-console.log(innerFuncs.plusOne)
-console.log(innerFuncs.minusOne)
+console.log(innerFuncs.plusOne());
+console.log(innerFuncs.minusOne())
 ```
 
 ```sh
